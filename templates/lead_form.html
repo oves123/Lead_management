@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lead Capture</title>
+</head>
+<body>
+    <h2>Capture Lead</h2>
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Submit</button>
+    </form>
+    <a href="{% url 'lead_list' %}">View Leads</a>
+</body>
+</html>
